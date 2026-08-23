@@ -1,3 +1,7 @@
+> ### ⚠️ Aki Agent Studio is now Aki Coding Studio
+> This repository is **discontinued**. The product has been renamed to **Aki Coding Studio**.
+> Please download the new app from [aki.ar/aki-coding-studio](https://aki.ar/aki-coding-studio).
+
 # Aki Agent Studio Releases
 
 This repository stores **release artifacts only** for Aki Agent Studio.
@@ -9,8 +13,3 @@ This repository stores **release artifacts only** for Aki Agent Studio.
 
 ## What this repository contains
 - Windows installer files (`.exe`).
-
-## First release in this repository
-- Product: **Aki Agent Studio**
-- Version: **0.0.28**
-- Installer: `Aki Agent Studio Setup.exe`
